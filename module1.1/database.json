@@ -1,0 +1,14 @@
+{
+  "users": {
+    "schema": {
+      "id": "integer",
+      "name": "string"
+    },
+    "rows": [
+      {
+        "id": 2,
+        "name": "Ivan"
+      }
+    ]
+  }
+}
